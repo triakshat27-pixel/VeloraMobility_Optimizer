@@ -1,0 +1,424 @@
+{
+  "requestDetails": [
+    {
+      "earlyTime": 490.0,
+      "employeeId": "E01",
+      "id": 0,
+      "lateTime": 525.0,
+      "priority": 1,
+      "sharingLimit": 1,
+      "vehiclePreference": "premium"
+    },
+    {
+      "earlyTime": 495.0,
+      "employeeId": "E02",
+      "id": 1,
+      "lateTime": 530.0,
+      "priority": 1,
+      "sharingLimit": 1,
+      "vehiclePreference": "premium"
+    },
+    {
+      "earlyTime": 500.0,
+      "employeeId": "E03",
+      "id": 2,
+      "lateTime": 535.0,
+      "priority": 1,
+      "sharingLimit": 1,
+      "vehiclePreference": "premium"
+    },
+    {
+      "earlyTime": 505.0,
+      "employeeId": "E04",
+      "id": 3,
+      "lateTime": 540.0,
+      "priority": 1,
+      "sharingLimit": 1,
+      "vehiclePreference": "premium"
+    },
+    {
+      "earlyTime": 510.0,
+      "employeeId": "E05",
+      "id": 4,
+      "lateTime": 570.0,
+      "priority": 2,
+      "sharingLimit": 2,
+      "vehiclePreference": "any"
+    },
+    {
+      "earlyTime": 510.0,
+      "employeeId": "E06",
+      "id": 5,
+      "lateTime": 570.0,
+      "priority": 2,
+      "sharingLimit": 2,
+      "vehiclePreference": "any"
+    },
+    {
+      "earlyTime": 525.0,
+      "employeeId": "E07",
+      "id": 6,
+      "lateTime": 600.0,
+      "priority": 3,
+      "sharingLimit": 3,
+      "vehiclePreference": "normal"
+    },
+    {
+      "earlyTime": 525.0,
+      "employeeId": "E08",
+      "id": 7,
+      "lateTime": 600.0,
+      "priority": 3,
+      "sharingLimit": 3,
+      "vehiclePreference": "normal"
+    },
+    {
+      "earlyTime": 570.0,
+      "employeeId": "E09",
+      "id": 8,
+      "lateTime": 660.0,
+      "priority": 4,
+      "sharingLimit": 3,
+      "vehiclePreference": "any"
+    },
+    {
+      "earlyTime": 480.0,
+      "employeeId": "E10",
+      "id": 9,
+      "lateTime": 520.0,
+      "priority": 1,
+      "sharingLimit": 1,
+      "vehiclePreference": "premium"
+    }
+  ],
+  "routes": [
+    {
+      "availabilityTime": 480.0,
+      "baselineCost": 2095.0,
+      "baselineTime": 248.0,
+      "capacity": 2,
+      "category": "premium",
+      "costPerKm": 10.0,
+      "fuelType": "electric",
+      "penaltyCost": 0.0,
+      "speed": 30.0,
+      "startLat": 12.935,
+      "startLon": 77.62,
+      "stops": [
+        {
+          "arrivalTime": 490.0,
+          "employeeId": "E01",
+          "forceAssigned": false,
+          "lat": 12.936,
+          "lon": 77.624,
+          "reqId": 0,
+          "type": "pickup",
+          "vehiclePreference": "premium",
+          "waitTime": 8.415399999999977
+        },
+        {
+          "arrivalTime": 504.19858,
+          "employeeId": "E01",
+          "forceAssigned": false,
+          "lat": 12.9716,
+          "lon": 77.5946,
+          "reqId": 0,
+          "type": "dropoff",
+          "vehiclePreference": "premium",
+          "waitTime": 0.0
+        },
+        {
+          "arrivalTime": 519.9096,
+          "employeeId": "E03",
+          "forceAssigned": false,
+          "lat": 12.94,
+          "lon": 77.628,
+          "reqId": 2,
+          "type": "pickup",
+          "vehiclePreference": "premium",
+          "waitTime": 0.0
+        },
+        {
+          "arrivalTime": 533.8643999999999,
+          "employeeId": "E03",
+          "forceAssigned": false,
+          "lat": 12.9716,
+          "lon": 77.5946,
+          "reqId": 2,
+          "type": "dropoff",
+          "vehiclePreference": "premium",
+          "waitTime": 0.0
+        },
+        {
+          "arrivalTime": 548.9892,
+          "employeeId": "E05",
+          "forceAssigned": false,
+          "lat": 12.93,
+          "lon": 77.62,
+          "reqId": 4,
+          "type": "pickup",
+          "vehiclePreference": "any",
+          "waitTime": 0.0
+        },
+        {
+          "arrivalTime": 551.1457,
+          "employeeId": "E06",
+          "forceAssigned": false,
+          "lat": 12.928,
+          "lon": 77.618,
+          "reqId": 5,
+          "type": "pickup",
+          "vehiclePreference": "any",
+          "waitTime": 0.0
+        },
+        {
+          "arrivalTime": 564.61312,
+          "employeeId": "E06",
+          "forceAssigned": false,
+          "lat": 12.9716,
+          "lon": 77.5946,
+          "reqId": 5,
+          "type": "dropoff",
+          "vehiclePreference": "any",
+          "waitTime": 0.0
+        },
+        {
+          "arrivalTime": 564.61312,
+          "employeeId": "E05",
+          "forceAssigned": false,
+          "lat": 12.9716,
+          "lon": 77.5946,
+          "reqId": 4,
+          "type": "dropoff",
+          "vehiclePreference": "any",
+          "waitTime": 0.0
+        },
+        {
+          "arrivalTime": 582.53838,
+          "employeeId": "E09",
+          "forceAssigned": false,
+          "lat": 12.915,
+          "lon": 77.605,
+          "reqId": 8,
+          "type": "pickup",
+          "vehiclePreference": "any",
+          "waitTime": 0.0
+        },
+        {
+          "arrivalTime": 602.5694599999999,
+          "employeeId": "E09",
+          "forceAssigned": false,
+          "lat": 12.9716,
+          "lon": 77.5946,
+          "reqId": 8,
+          "type": "dropoff",
+          "vehiclePreference": "any",
+          "waitTime": 0.0
+        }
+      ],
+      "totalCost": 570.7703,
+      "totalDist": 57.07703,
+      "totalTime": 122.56945999999994,
+      "vehicleId": 0,
+      "vehicleIdStr": "V01",
+      "vehicleType": "4w"
+    },
+    {
+      "availabilityTime": 480.0,
+      "baselineCost": 860.0,
+      "baselineTime": 86.0,
+      "capacity": 2,
+      "category": "premium",
+      "costPerKm": 11.0,
+      "fuelType": "electric",
+      "penaltyCost": 0.0,
+      "speed": 28.0,
+      "startLat": 12.94,
+      "startLon": 77.625,
+      "stops": [
+        {
+          "arrivalTime": 495.0,
+          "employeeId": "E02",
+          "forceAssigned": false,
+          "lat": 12.938,
+          "lon": 77.626,
+          "reqId": 1,
+          "type": "pickup",
+          "vehiclePreference": "premium",
+          "waitTime": 13.252242857142846
+        },
+        {
+          "arrivalTime": 509.4108642857143,
+          "employeeId": "E02",
+          "forceAssigned": false,
+          "lat": 12.9716,
+          "lon": 77.5946,
+          "reqId": 1,
+          "type": "dropoff",
+          "vehiclePreference": "premium",
+          "waitTime": 0.0
+        },
+        {
+          "arrivalTime": 524.5798071428571,
+          "employeeId": "E04",
+          "forceAssigned": false,
+          "lat": 12.942,
+          "lon": 77.63,
+          "reqId": 3,
+          "type": "pickup",
+          "vehiclePreference": "premium",
+          "waitTime": 0.0
+        },
+        {
+          "arrivalTime": 538.4380285714286,
+          "employeeId": "E04",
+          "forceAssigned": false,
+          "lat": 12.9716,
+          "lon": 77.5946,
+          "reqId": 3,
+          "type": "dropoff",
+          "vehiclePreference": "premium",
+          "waitTime": 0.0
+        }
+      ],
+      "totalCost": 231.9537,
+      "totalDist": 21.0867,
+      "totalTime": 58.43802857142862,
+      "vehicleId": 1,
+      "vehicleIdStr": "V02",
+      "vehicleType": "4w"
+    },
+    {
+      "availabilityTime": 480.0,
+      "baselineCost": 700.0,
+      "baselineTime": 35.0,
+      "capacity": 4,
+      "category": "normal",
+      "costPerKm": 14.0,
+      "fuelType": "petrol",
+      "penaltyCost": 3218350.285714287,
+      "speed": 35.0,
+      "startLat": 12.92,
+      "startLon": 77.61,
+      "stops": [
+        {
+          "arrivalTime": 537.4882285714286,
+          "employeeId": "E10",
+          "forceAssigned": false,
+          "lat": 13.05,
+          "lon": 77.8,
+          "reqId": 9,
+          "type": "pickup",
+          "vehiclePreference": "premium",
+          "waitTime": 0.0
+        },
+        {
+          "arrivalTime": 589.3610057142857,
+          "employeeId": "E10",
+          "forceAssigned": false,
+          "lat": 12.9716,
+          "lon": 77.5946,
+          "reqId": 9,
+          "type": "dropoff",
+          "vehiclePreference": "premium",
+          "waitTime": 0.0
+        }
+      ],
+      "totalCost": 893.11488,
+      "totalDist": 63.79392,
+      "totalTime": 109.36100571428574,
+      "vehicleId": 2,
+      "vehicleIdStr": "V03",
+      "vehicleType": "4w"
+    },
+    {
+      "availabilityTime": 480.0,
+      "baselineCost": 765.0,
+      "baselineTime": 116.0,
+      "capacity": 6,
+      "category": "normal",
+      "costPerKm": 18.0,
+      "fuelType": "diesel",
+      "penaltyCost": 0.0,
+      "speed": 32.0,
+      "startLat": 12.95,
+      "startLon": 77.63,
+      "stops": [
+        {
+          "arrivalTime": 525.0,
+          "employeeId": "E08",
+          "forceAssigned": false,
+          "lat": 12.948,
+          "lon": 77.633,
+          "reqId": 7,
+          "type": "pickup",
+          "vehiclePreference": "normal",
+          "waitTime": 44.33969999999999
+        },
+        {
+          "arrivalTime": 529.987425,
+          "employeeId": "E07",
+          "forceAssigned": false,
+          "lat": 12.95,
+          "lon": 77.635,
+          "reqId": 6,
+          "type": "pickup",
+          "vehiclePreference": "normal",
+          "waitTime": 0.0
+        },
+        {
+          "arrivalTime": 544.0346812500001,
+          "employeeId": "E08",
+          "forceAssigned": false,
+          "lat": 12.9716,
+          "lon": 77.5946,
+          "reqId": 7,
+          "type": "dropoff",
+          "vehiclePreference": "normal",
+          "waitTime": 0.0
+        },
+        {
+          "arrivalTime": 544.0346812500001,
+          "employeeId": "E07",
+          "forceAssigned": false,
+          "lat": 12.9716,
+          "lon": 77.5946,
+          "reqId": 6,
+          "type": "dropoff",
+          "vehiclePreference": "normal",
+          "waitTime": 0.0
+        }
+      ],
+      "totalCost": 189.07182,
+      "totalDist": 10.50399,
+      "totalTime": 64.03468125000006,
+      "vehicleId": 3,
+      "vehicleIdStr": "V04",
+      "vehicleType": "van"
+    }
+  ],
+  "summary": {
+    "distanceMethodUsed": "osrm",
+    "globalCost": 3219776.0441569476,
+    "objectiveWeightsUsed": {
+      "wCost": 0.7,
+      "wTime": 0.3
+    },
+    "penaltyWeightsUsed": {
+      "lateArrivalPenaltyPerMin": 10.0,
+      "maxDelayViolationPenalty": 100000.0,
+      "sharingViolationPenalty": 500.0,
+      "unassignedPenalty": 50000.0,
+      "vehiclePrefViolationPenalty": 300.0
+    },
+    "totalBaselineCost": 4420.0,
+    "totalBaselineTime": 485.0,
+    "totalDistance": 152.46164,
+    "totalMoneyCost": 1884.9107,
+    "totalPenaltyCost": 3218350.285714287,
+    "totalTime": 354.40317553571435,
+    "unassignedCount": 0,
+    "vehiclesUsed": 4
+  },
+  "unassigned": []
+}
